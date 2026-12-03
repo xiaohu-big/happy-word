@@ -1,0 +1,36 @@
+# 词汇冒险
+
+一个手机优先、可离线安装的双人英语词汇 PWA。内置高考、四级、六级和专八词库，支持间隔复习、自定义奖励关卡、奖励记录与 EmailJS 邮件提醒。
+
+## 本地运行
+
+```powershell
+npm install
+npm run dev
+```
+
+打开 `http://localhost:5173`。
+
+## 构建
+
+```powershell
+npm run check
+npm run build
+```
+
+## 数据
+
+- 学习进度和奖励记录保存在浏览器 `localStorage`。
+- “我”和“媳妇”是两个独立档案。
+- 每个浏览器保存各自的数据，不会自动跨设备同步。
+- 默认奖励通知邮箱为 `1165872335@qq.com`，可在设置页修改。
+
+## GitHub Pages
+
+静态站点发布在 `gh-pages` 分支。重新发布可运行：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts/deploy-github-pages.ps1
+```
+
+脚本通过 GitHub REST API 发布，不要求本机能够直接 `git push`。
